@@ -1,4 +1,4 @@
-# Cleeng developer documentation - changed
+# Cleeng developer documentation
 
 Welcome! This portal covers the **Cleeng API 3.1** — the subscriber
 management and monetization platform.
