@@ -1,0 +1,53 @@
+{
+  "$schema": "https://registry.scalar.com/@scalar/schemas/config",
+  "scalar": "2.0.0",
+  "info": {
+    "title": "Cleeng developer documentation",
+    "description": "Developer documentation for the Cleeng API 3.1"
+  },
+  "siteConfig": {
+    "subdomain": "cleeng-docs-demo",
+    "theme": "default"
+  },
+  "navigation": {
+    "routes": {
+      "/": {
+        "type": "group",
+        "title": "Cleeng developer documentation",
+        "children": {
+          "": {
+            "type": "page",
+            "title": "Welcome",
+            "filepath": "docs/welcome.md"
+          },
+          "/getting-started": {
+            "type": "group",
+            "title": "Getting started",
+            "children": {
+              "/about-the-api": {
+                "type": "page",
+                "title": "About the Cleeng API",
+                "filepath": "docs/about-the-api.md"
+              }
+            }
+          },
+          "/api-curated": {
+            "type": "openapi",
+            "title": "Cleeng API 3.1 — curated",
+            "filepath": "api-reference/openapi.yaml"
+          },
+          "/api-full": {
+            "type": "openapi",
+            "title": "Cleeng API 3.1 — full",
+            "url": "https://cleeng.com/3.1/docs"
+          },
+          "/whats-new": {
+            "type": "page",
+            "title": "What's new",
+            "filepath": "docs/whats-new.md"
+          }
+        }
+      }
+    }
+  }
+}
